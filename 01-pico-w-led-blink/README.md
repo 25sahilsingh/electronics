@@ -2,6 +2,8 @@
 
 <!-- video -->**Video:** coming soon<!-- /video -->
 
+**Interactive lesson:** [build it step by step in 3D, then rewire it](https://25sahilsingh.github.io/electronics/lessons/01-pico-w-led-blink/)
+
 The LED turns on for 1 second, then off for 1 second, forever.
 
 ## Parts
