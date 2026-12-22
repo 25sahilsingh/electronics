@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://25sahilsingh.github.io/electronics/sitemap.xml
