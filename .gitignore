@@ -1,0 +1,7 @@
+# videos are linked, never stored here
+*.mp4
+*.mov
+*.mkv
+*.webm
+__pycache__/
+.env
