@@ -47,8 +47,8 @@ In the video the Pico sits at the top of the breadboard, so pin 1 is in row 1:
 | From | To |
 |---|---|
 | Wire 1 | row 20, column a → row 23, column a |
-| Resistor | row 23, column c → row 27, column c |
-| LED long leg (+) | row 27, column e |
+| Resistor | row 23, column b → row 27, column b |
+| LED long leg (+) | row 27, column d |
 | LED short leg (−) | row 28, column e |
 | Wire 2 | row 28, column a → row 18, column a |
 
