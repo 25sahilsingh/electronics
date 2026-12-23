@@ -1,6 +1,6 @@
 # Electronics
 
-Code for the **Electronic Optimization** videos. Every project also has a lesson with a 3D circuit you can rewire in your browser: **[25sahilsingh.github.io/electronics](https://25sahilsingh.github.io/electronics/)**
+Code for the **Shock Optimization** videos. Every project also has a lesson with a 3D circuit you can rewire in your browser: **[25sahilsingh.github.io/electronics](https://25sahilsingh.github.io/electronics/)**
 
 Small electronics projects, one at a time. Each folder has the code, the parts list and the exact wiring from the matching 3D video.
 
