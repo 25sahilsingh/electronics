@@ -1,6 +1,6 @@
 # How a breadboard works
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [watch it here](https://youtube.com/shorts/pl5sRlD6pfM)<!-- /video -->
 
 **Rewire this circuit in your browser:** [the lesson with a 3D board](https://25sahilsingh.github.io/electronics/lessons/00-breadboard-basics/)
 
