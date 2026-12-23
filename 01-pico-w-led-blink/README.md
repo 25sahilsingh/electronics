@@ -1,6 +1,6 @@
 # 01 · Blink an LED with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [watch it here](https://youtube.com/shorts/wjhmy2IAG44)<!-- /video -->
 
 **Interactive lesson:** [build it step by step in 3D, then rewire it](https://25sahilsingh.github.io/electronics/lessons/01-pico-w-led-blink/)
 
