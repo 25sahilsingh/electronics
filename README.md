@@ -1,15 +1,15 @@
 # Electronics
 
-Code for the **Shock Optimization** videos. Every project also has a lesson with a 3D circuit you can rewire in your browser: **[25sahilsingh.github.io/electronics](https://25sahilsingh.github.io/electronics/)**
+Code for the **Shock Engineering** (English) and **Shock Optimization** (Hindi) videos. Every project also has a lesson with a 3D circuit you can rewire in your browser: **[25sahilsingh.github.io/electronics](https://25sahilsingh.github.io/electronics/)**
 
-Watch the full series in order: **[YouTube playlist](https://www.youtube.com/playlist?list=PLB0GEtcZOa2M)**
+Watch the full series in order: **[English playlist](https://www.youtube.com/playlist?list=PLbzYIzEt58JQ)** or **[Hindi playlist](https://www.youtube.com/playlist?list=PLB0GEtcZOa2M)**
 
 Small electronics projects, one at a time. Each folder has the code, the parts list and the exact wiring from the matching 3D video.
 
 | # | Project | Board | Video |
 |---|---|---|---|
 <!-- projects -->
-| 00 | [How a breadboard works](00-breadboard-basics/) | 2 × AA cells, no Pico | [Watch](https://youtube.com/shorts/pl5sRlD6pfM) |
+| 00 | [How a breadboard works](00-breadboard-basics/) | 2 × AA cells, no Pico | [English](https://youtube.com/shorts/BKpqxCGmVuU), [Hindi](https://youtube.com/shorts/pl5sRlD6pfM) |
 | 01 | [Blink an LED](01-pico-w-led-blink/) | Raspberry Pi Pico W | [Watch](https://youtube.com/shorts/wjhmy2IAG44) |
 | 02 | [Push button and LED](02-pico-w-button/) | Raspberry Pi Pico W | coming soon |
 <!-- /projects -->
