@@ -13,6 +13,7 @@ Small electronics projects, one at a time. Each folder has the code, the parts l
 | 01 | [Blink an LED](01-pico-w-led-blink/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/9TBXyYAHvQk), [Hindi](https://youtube.com/shorts/wjhmy2IAG44) |
 | 02 | [Push button and LED](02-pico-w-button/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/Ea7tJPx4cxw), [Hindi](https://youtube.com/shorts/yFPgdXtY-t0) |
 | 03 | [Fade an LED with PWM](03-pico-w-led-fade/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/VzIHeW11i9M), [Hindi](https://youtube.com/shorts/e4ZdJnCohOU) |
+| 04 | [Play notes on a buzzer](04-pico-w-buzzer/) | Raspberry Pi Pico W | coming soon |
 <!-- /projects -->
 
 **New here?** Start with 00: it explains the breadboard with just two AA cells. Then do project 01 and follow its README from top to bottom.
