@@ -68,6 +68,17 @@ The resistor limits the current to about 4 mA, which keeps the LED and the pin s
 1. Open [`main.py`](main.py) in Thonny and press **Run**.
 2. To make it start by itself on power-up, save it to the Pico as `main.py`.
 
+## Try it without any parts
+
+You can run this project in [Wokwi](https://wokwi.com), a free simulator in your browser. No account needed.
+
+1. Open a [new Pico W project](https://wokwi.com/projects/new/micropython-pi-pico-w).
+2. Click the `diagram.json` tab, delete everything in it and paste this folder's [`diagram.json`](diagram.json).
+3. Click the `main.py` tab and do the same with [`main.py`](main.py).
+4. Press the green play button. The LED blinks once every two seconds.
+
+In the picture the Pico sits above the breadboard, not on it. Every pin is wired to the row it would sit in, so the connections are the same as in the wiring table. The simulator cannot show a loose wire or a bad solder joint.
+
 ## If the LED does not blink
 
 - Turn the LED around. It only works one way.
