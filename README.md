@@ -12,6 +12,7 @@ Small electronics projects, one at a time. Each folder has the code, the parts l
 | 00 | [How a breadboard works](00-breadboard-basics/) | 2 × AA cells, no Pico | [English](https://youtube.com/shorts/BKpqxCGmVuU), [Hindi](https://youtube.com/shorts/pl5sRlD6pfM) |
 | 01 | [Blink an LED](01-pico-w-led-blink/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/9TBXyYAHvQk), [Hindi](https://youtube.com/shorts/wjhmy2IAG44) |
 | 02 | [Push button and LED](02-pico-w-button/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/Ea7tJPx4cxw), [Hindi](https://youtube.com/shorts/yFPgdXtY-t0) |
+| 03 | [Fade an LED with PWM](03-pico-w-led-fade/) | Raspberry Pi Pico W | coming soon |
 <!-- /projects -->
 
 **New here?** Start with 00: it explains the breadboard with just two AA cells. Then do project 01 and follow its README from top to bottom.
