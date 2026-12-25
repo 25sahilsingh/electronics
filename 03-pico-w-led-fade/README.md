@@ -74,6 +74,17 @@ If the board does not have MicroPython yet, follow the [first-time setup in proj
 
 Then try your own numbers: a longer `sleep` for a slower fade, or `led.freq(20)` to see the flicker that is hidden inside the fade. Very low values such as 5 give the error `freq too small`, because the chip cannot count that slowly.
 
+## Try it without any parts
+
+You can run this project in [Wokwi](https://wokwi.com), a free simulator in your browser. No account needed.
+
+1. Open a [new Pico W project](https://wokwi.com/projects/new/micropython-pi-pico-w).
+2. Click the `diagram.json` tab, delete everything in it and paste this folder's [`diagram.json`](diagram.json).
+3. Click the `main.py` tab and do the same with [`main.py`](main.py).
+4. Press the green play button. The LED glows slowly and fades slowly.
+
+In the picture the Pico sits above the breadboard, not on it. Every pin is wired to the row it would sit in, so the connections are the same as in the wiring table. The simulator cannot show a loose wire or a bad solder joint.
+
 ## If it does not work
 
 - **The LED stays dark:** turn it around. The long leg goes to the resistor.
