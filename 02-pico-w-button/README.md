@@ -90,6 +90,17 @@ If the board does not have MicroPython yet, follow the [first-time setup in proj
 2. Press the button.
 3. To make it start by itself on power-up, save it to the Pico as `main.py`.
 
+## Try it without any parts
+
+You can run this project in [Wokwi](https://wokwi.com), a free simulator in your browser. No account needed.
+
+1. Open a [new Pico W project](https://wokwi.com/projects/new/micropython-pi-pico-w).
+2. Click the `diagram.json` tab, delete everything in it and paste this folder's [`diagram.json`](diagram.json).
+3. Click the `main.py` tab and do the same with [`main.py`](main.py).
+4. Press the green play button. Hold the button in the picture down with the mouse and watch the LED.
+
+In the picture the Pico sits above the breadboard, not on it. Every pin is wired to the row it would sit in, so the connections are the same as in the wiring table. The simulator cannot show a loose wire or a bad solder joint.
+
 ## If it does not work
 
 - **The LED is always on:** both wires are in the same row of the button, or the button is turned by 90 degrees. Turn it a quarter turn, or check rows 22 and 24.
