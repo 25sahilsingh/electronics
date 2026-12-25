@@ -1,6 +1,6 @@
 # 03 · Fade an LED with PWM on the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [English](https://youtube.com/shorts/VzIHeW11i9M) or [Hindi](https://youtube.com/shorts/e4ZdJnCohOU)<!-- /video -->
 
 **Interactive lesson:** [run it in 3D and change the brightness yourself](https://25sahilsingh.github.io/electronics/lessons/03-pico-w-led-fade/)
 
