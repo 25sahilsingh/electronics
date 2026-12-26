@@ -1,6 +1,6 @@
 # 04 · Play notes on a buzzer with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [Hindi](https://youtube.com/shorts/CzRUaZsucwc)<!-- /video -->
 
 **Interactive lesson:** [play this buzzer in your browser and rewire it in 3D](https://25sahilsingh.github.io/electronics/lessons/04-pico-w-buzzer/)
 
