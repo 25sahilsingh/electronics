@@ -1,6 +1,6 @@
 # 05 · Measure temperature with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [English](https://youtube.com/shorts/Mmy7CkWIM9A) or [Hindi](https://youtube.com/shorts/aYc634nXyY0)<!-- /video -->
 
 **Interactive lesson:** [warm up this circuit in your browser and rewire it in 3D](https://25sahilsingh.github.io/electronics/lessons/05-pico-w-temperature/)
 
