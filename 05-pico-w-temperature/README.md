@@ -12,7 +12,7 @@ A small bead called a thermistor feels how warm it is, and the Pico prints the t
 |---|---|---|
 | Raspberry Pi Pico W | 1 | With header pins soldered on. A Pico, Pico 2 or Pico 2 W is wired the same way. |
 | NTC thermistor, 10 kΩ | 1 | Often sold as MF52-103, with a beta value of 3950. It has no plus or minus side. |
-| Resistor, 10 kΩ | 1 | Bands: brown, black, orange. Not the 330 Ω one from the earlier projects. |
+| Resistor, 10 kΩ | 1 | Bands: brown, black, orange (with five bands: brown, black, black, red). Not the 330 Ω one from the earlier projects. |
 | Breadboard | 1 | |
 | Jumper wires, male to male | 3 | |
 | Micro-USB cable | 1 | It must carry data, not only charge |
@@ -84,7 +84,7 @@ If your thermistor has another beta value on its packet, for example 3435, write
 If the board does not have MicroPython yet, follow the [first-time setup in project 01](../01-pico-w-led-blink/#first-time-setup-once-per-board).
 
 1. Open [`main.py`](main.py) in Thonny and press **Run**. A new line appears in the Shell every second.
-2. Hold the bead between two fingers. The number climbs towards the temperature of your skin, usually a little over 30 °C.
+2. Hold the bead between two fingers. The number climbs towards the temperature of your skin, usually a little over 30 °C. One fingertip works too, only slower. A real bead needs a little longer than the one in the video.
 3. Let go and it slowly falls back.
 
 Expect it to be right to about 1 or 2 °C. The last digit jumps around a little, and that is normal.
@@ -106,6 +106,7 @@ In the picture the Pico sits above the breadboard, not on it. Every pin is wired
 
 - **`ZeroDivisionError`, or far below zero:** no voltage reaches the pin. Check the red wire in 5j and 28j, and the thermistor in 28g and 26g.
 - **`ValueError: math domain error`:** nothing pulls the pin down. Check the resistor in 26i and 22i, and the black wire in 22j and 18j.
+- **The number jumps around or makes no sense:** the measuring pin hangs in the air. Check the yellow wire in 26j and 10j.
 - **The number falls when you touch the bead:** the red and black wires are swapped.
 - **Much too cold all the time:** you probably used the 330 Ω resistor. The 10 kΩ one is brown, black, orange.
 - **Much too warm all the time:** the red wire is on pin 40 (5 V) and not on pin 36.
