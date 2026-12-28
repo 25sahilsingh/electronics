@@ -1,6 +1,6 @@
 # 06 · Temperature on your phone with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
+<!-- video -->**Video:** [English](https://youtube.com/shorts/d9O_LtSVHLM) or [Hindi](https://youtube.com/shorts/d3WXm7SokCE)<!-- /video -->
 
 **Interactive lesson:** [warm up the bead in your browser and rewire the board in 3D](https://25sahilsingh.github.io/electronics/lessons/06-pico-w-phone/)
 
