@@ -15,7 +15,7 @@ Small electronics projects, one at a time. Each folder has the code, the parts l
 | 03 | [Fade an LED with PWM](03-pico-w-led-fade/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/VzIHeW11i9M), [Hindi](https://youtube.com/shorts/e4ZdJnCohOU) |
 | 04 | [Play notes on a buzzer](04-pico-w-buzzer/) | Raspberry Pi Pico W | [English](https://youtube.com/shorts/6Keg3ornkwI), [Hindi](https://youtube.com/shorts/CzRUaZsucwc) |
 | 05 | [Measure temperature](05-pico-w-temperature/) | Pico W | [English](https://youtube.com/shorts/Mmy7CkWIM9A), [Hindi](https://youtube.com/shorts/aYc634nXyY0) |
-| 06 | [Temperature on your phone (own Wi-Fi)](06-pico-w-phone/) | Pico W | [English](https://youtube.com/shorts/d9O_LtSVHLM), [Hindi](https://youtube.com/shorts/d3WXm7SokCE) |
+| 06 | [Temperature on your phone (own Wi-Fi)](06-pico-w-phone/) | Pico W | [English](https://youtu.be/cK5AtBHFuCQ), [Hindi](https://youtu.be/SUG_7T-hva4) |
 | 07 | [Switch a light from your phone](07-pico-w-phone-light/) | Pico W | [English](https://youtu.be/U7DBeVew8AM), [Hindi](https://youtu.be/ub_wfKfuvk8) |
 <!-- /projects -->
 

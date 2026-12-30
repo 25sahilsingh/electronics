@@ -1,6 +1,7 @@
 # 06 · Temperature on your phone with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** [English](https://youtube.com/shorts/d9O_LtSVHLM) or [Hindi](https://youtube.com/shorts/d3WXm7SokCE)<!-- /video -->
+<!-- video -->**Video:** [English](https://youtu.be/cK5AtBHFuCQ) or [Hindi](https://youtu.be/SUG_7T-hva4)<!-- /video -->
+<!-- short -->**93-second version:** [English](https://youtube.com/shorts/d9O_LtSVHLM) or [Hindi](https://youtube.com/shorts/d3WXm7SokCE)<!-- /short -->
 
 **Interactive lesson:** [warm up the bead in your browser and rewire the board in 3D](https://25sahilsingh.github.io/electronics/lessons/06-pico-w-phone/)
 
@@ -92,5 +93,5 @@ You can also start the real code in [Wokwi](https://wokwi.com), a free simulator
 - **`OSError: EADDRINUSE`:** the old program still holds the address. Unplug the Pico and plug it in again.
 - **It stops after some seconds on a power bank:** many power banks switch off when so little current flows. Try another one, or a phone charger.
 - **Far below zero:** check the red wire in 5j and 28j, and the thermistor in 28g and 26g.
-- **Above 1000 °C:** check the resistor in 26i and 22i, and the black wire in 22j and 18j.
+- **Far too high:** check the resistor in 26i and 22i, and the black wire in 22j and 18j.
 - **The number jumps around:** check the yellow wire in 26j and 10j.
