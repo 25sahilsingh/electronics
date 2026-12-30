@@ -1,7 +1,7 @@
 # 07 · Switch a light from your phone with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** coming soon<!-- /video -->
-<!-- short --><!-- /short -->
+<!-- video -->**Video:** [English](https://youtu.be/U7DBeVew8AM) or [Hindi](https://youtu.be/ub_wfKfuvk8)<!-- /video -->
+<!-- short -->**40-second version:** [English](https://youtube.com/shorts/NT3jl9AvXSI) or [Hindi](https://youtube.com/shorts/Ak6sG72O91c)<!-- /short -->
 
 **Interactive lesson:** [tap the button in your browser and rewire the board in 3D](https://25sahilsingh.github.io/electronics/lessons/07-pico-w-phone-light/)
 
