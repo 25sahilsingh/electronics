@@ -1,6 +1,6 @@
 # 08 · Automatic night lamp with the Raspberry Pi Pico W
 
-<!-- video --><!-- /video -->
+<!-- video -->**Video:** [English](https://youtube.com/shorts/FQbRol2D6D4) or [Hindi](https://youtube.com/shorts/iRaI_A8RgVs)<!-- /video -->
 
 **Interactive lesson:** [cover the sensor in your browser and rewire the board in 3D](https://25sahilsingh.github.io/electronics/lessons/08-pico-w-night-lamp/)
 
