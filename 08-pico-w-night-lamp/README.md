@@ -1,10 +1,11 @@
 # 08 · Automatic night lamp with the Raspberry Pi Pico W
 
-<!-- video -->**Video:** [English](https://youtube.com/shorts/FQbRol2D6D4) or [Hindi](https://youtube.com/shorts/iRaI_A8RgVs)<!-- /video -->
+<!-- video -->**Video:** [English](https://youtu.be/RCPdy-H6b50) or [Hindi](https://youtu.be/4Fn4fDzd0lk)<!-- /video -->
+<!-- short -->**40-second version:** [English](https://youtube.com/shorts/FQbRol2D6D4) or [Hindi](https://youtube.com/shorts/iRaI_A8RgVs)<!-- /short -->
 
 **Interactive lesson:** [cover the sensor in your browser and rewire the board in 3D](https://25sahilsingh.github.io/electronics/lessons/08-pico-w-night-lamp/)
 
-A light sensor tells the Pico how bright the room is. When it gets dark, the Pico switches an LED lamp on. When it is bright again, the lamp goes off. In the video a cat named Billu puts his paw on the sensor, and the lamp thinks it is night.
+A light sensor tells the Pico how bright the room is. When it gets dark, the Pico switches an LED lamp on. When it is bright again, the lamp goes off. In the short version a cat named Billu puts his paw on the sensor, and the lamp thinks it is night.
 
 ## Parts
 
@@ -19,7 +20,7 @@ A light sensor tells the Pico how bright the room is. When it gets dark, the Pic
 | Jumper wires, male to male | 5 | |
 | Micro-USB cable | 1 | It must carry data, not only charge |
 
-**Use one small LED only.** The moon lamp in the video is a lampshade with an LED inside. A Pico pin cannot power a real table lamp, a bulb or an LED strip, and **mains voltage must never go on a breadboard**.
+**Use one small LED only.** The moon lamp in the short version is a lampshade with an LED inside. A Pico pin cannot power a real table lamp, a bulb or an LED strip, and **mains voltage must never go on a breadboard**.
 
 ## Find the right pin
 
